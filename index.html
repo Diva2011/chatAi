@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Two-Person Chat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- User Selection -->
+        <div id="user-selection" class="user-selection">
+            <h1>👥 Two-Person Chat</h1>
+            <p>Choose your username:</p>
+            <input type="text" id="username-input" placeholder="Enter your name" maxlength="20">
+            <div class="user-buttons">
+                <button id="user1-btn" class="user-btn user1">Person 1</button>
+                <button id="user2-btn" class="user-btn user2">Person 2</button>
+            </div>
+            <p class="instruction">Share this link with your friend!</p>
+        </div>
+
+        <!-- Chat Interface -->
+        <div id="chat-container" class="chat-container" style="display: none;">
+            <div class="chat-header">
+                <span id="current-user"></span>
+                <span class="status" id="connection-status">🟡 Waiting for other user...</span>
+            </div>
+            <div id="messages" class="messages"></div>
+            <div class="message-input">
+                <input type="text" id="message-input" placeholder="Type a message..." maxlength="500">
+                <button id="send-btn">Send</button>
+                <button id="clear-btn">Clear Chat</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
